@@ -56,3 +56,4 @@ The hackathon MVP is complete. The app runs on SvelteKit with:
 | 2026-03-20 | Converted from Next.js template to SvelteKit IQ Captcha project |
 | 2026-03-20 | Built question bank, API, UI component, and landing page |
 | 2026-03-20 | All checks passing (lint, typecheck, build) |
+| 2026-03-20 | Added comprehensive README.md with badges, API docs, project structure, and getting started guide |
